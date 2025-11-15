@@ -1,0 +1,7 @@
+D:\c shape\XY\SDL2\obj\Debug\SDL2.csproj.AssemblyReference.cache
+D:\c shape\XY\SDL2\obj\Debug\SDL2.csproj.CoreCompileInputs.cache
+D:\c shape\XY\SDL2\bin\Debug\SDL2.dll.config
+D:\c shape\XY\SDL2\bin\Debug\SDL2.dll
+D:\c shape\XY\SDL2\bin\Debug\SDL2.pdb
+D:\c shape\XY\SDL2\obj\Debug\SDL2.dll
+D:\c shape\XY\SDL2\obj\Debug\SDL2.pdb
